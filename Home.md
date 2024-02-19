@@ -23,7 +23,7 @@
     <p>This is the sandbox for gb4gb process.Rules and other testing related to the gb4gb process wil be done on this server.</p>
     <h1>III.gb4gb-is-01 :</h1>
     <p>This  server is dedicated for the inforserver for the gb4gb service.Using infoserver the information will be displayed in the user interface </p>
-    <h1>gb4gb will work in the following ways :</h1>
+    <h1>gb4gb service works in this way :</h1>
     <p>
         1.The data source for the gb4gb application is other Glassbeam servers which will send the logs to the kafka servers.
         Here logback.xml file need to present in conf directory of an applications,from where you need to stream the logs.
@@ -58,8 +58,5 @@
         <p>4.The LcpBatchWithRules must be up and running befor we start GB4GBStream service.LcpBatchWithRules will pickup  the bundles from the <b>/ebs/kafka/kafka_gb4gb-2.3.0/permanent/</b> and parse the bundles.</p>
         <p>5.After this the log files will go to cassandra and solr nodes </p>
         <p>6 You can verify this in UI by using this link <a href="https://gbforgbui.glassbeam.com/">https://gbforgbui.glassbeam.com/</a> under GbforGb product </p>
-
-
-    
 </body>
 </html>
