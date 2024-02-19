@@ -23,7 +23,6 @@
     <p>This is the sandbox for gb4gb process.Rules and other testing related to the gb4gb process wil be done on this server.</p>
     <h1>III.gb4gb-is-01 :</h1>
     <p>This  server is dedicated for the inforserver for the gb4gb service.Using infoserver the information will be displayed in the user interface </p>
-
     <h1>How it works ???</h1>
     <p>
         1.The data source for the gb4gb application is other Glassbeam servers which will send the logs to the kafka servers.
